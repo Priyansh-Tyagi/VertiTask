@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#body_div{
+    height: 50vh;
+    width: 50vh;
+    display: flex;
+    align-items: center;
+    border: 2px solid black;
+
+}
+
+#sidebar{
+    height: 50vh;
+    width: 10vh;
+    display: flex;
+    justify-content: center;
+    border: 2px solid black;
+}
+
+#mainframe{
+    height: 50vh;
+    width: 40vh;
+    border: 2px solid black;
+}
+
+#sidebar{
+    display: grid;
+}
+
+.sidebar_icons{
+    border: 2px solid black;
+    height: 30px;
+    width: 50px;
+    border-radius: 20%;
+}
